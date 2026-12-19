@@ -15,7 +15,7 @@ Webhook-бот для воронки Ларисы. На `/start` — приве�
 
 ### 2. Деплой на Vercel
 ```bash
-npm install
+pnpm install
 vercel --prod
 ```
 
